@@ -5,7 +5,7 @@ add(B(44,0.05,44),M('#4a3424'),OI,-0.04,1).castShadow=false;
 add(B(6.5,3.6,0.15),M('#6e4a30'),OI,1.8,-4);add(B(0.15,3.6,12),M('#6e4a30'),OI-3.2,1.8,1);add(B(0.15,3.6,12),M('#6e4a30'),OI+3.2,1.8,1);
 ['deri','iplik','kumas','kereste','boya_kahve','balmumu'].forEach((k,i)=>{const o=MATS[k].mk();o.scale.setScalar(1.4);o.position.set(OI-2.4+i*0.95,2.22,-3.82);S.add(o)});
 place('barrel',{x:OI-2.85,z:5.6,h:0.85});add(Cy(0.3,0.26,0.7,10),M('#8a5530'),OI+2.75,0.35,5.6);
-add(B(1.3,0.9,0.06),glow('#ffe6a8'),OI+1.6,2.9,-3.9).castShadow=false;
+add(B(1.3,0.9,0.06),TEMEL?winM:glow('#ffe6a8'),OI+1.6,2.9,-3.9).castShadow=false;
 /* bölümlü salon: ısı · ahşap ve toprak · tekstil */
 {const fl=(w,d,c,x,z,y)=>{const m=add(B(w,0.014,d),M(c),OI+x,y||0.032,z);m.castShadow=false;return m};
  fl(3.05,4.5,'#7a3e2c',-1.6,-1.7);for(let i=1;i<8;i++)fl(3.05,0.02,'#5e2e20',-1.6,-3.95+i*0.56,0.041);for(let i=1;i<5;i++)fl(0.02,4.5,'#5e2e20',-3.1+i*0.6,-1.7,0.041);
@@ -46,6 +46,6 @@ const ST=[
 ST.forEach(s=>s.rec.forEach(r=>{r.s=Math.round(r.s*(STX[s.id]||4))}));
 /* sıra: fici, cikrik, kazan, pres, ors, testere, cark, dokuma */
 const SP=[[-2.2,-0.55],[1.5,3.0],[-0.85,-1.9],[2.2,-0.55],[-2.2,-3.0],[2.2,-3.0],[0.85,-1.9],[-1.5,3.0]];
-ST.forEach((s,i)=>{const g=new THREE.Group(),m=new THREE.Group(),x=OI+SP[i][0],z=SP[i][1];s.mk(m);m.scale.setScalar(0.88);m.position.y=0.06;g.add(m);s.m=m;s.wheel=m.userData.wheel;s.liq=m.userData.liq;
+ST.forEach((s,i)=>{const g=new THREE.Group(),m=new THREE.Group(),x=OI+SP[i][0],z=SP[i][1];if(TEMEL)temelIstasyon(s,m);else s.mk(m);m.scale.setScalar(0.88);m.position.y=0.06;g.add(m);s.m=m;s.wheel=m.userData.wheel;s.liq=m.userData.liq;
 s.base=put(g,Cy(0.72,0.75,0.06,28),M('#6e4a2c'),0,0.03,0);const h=new THREE.Mesh(Cy(0.95,0.95,1.7,12),HID);h.position.y=0.85;g.add(h);
 g.position.set(x,0,z);g.userData.st=s;S.add(g);s.g=g;s.jobs=[];s.lvl=1;s.ready=null;s.lbl=label('islik',V(x,0.08,z+0.78),null,true);s.lbl.el.classList.add('stl','sm');s.lbl.el.onclick=()=>stationTap(s)});
