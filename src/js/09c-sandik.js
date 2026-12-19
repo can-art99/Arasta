@@ -22,7 +22,7 @@ function chIcon(c,big){const k=c.id+(big?'b':'');if(CHIC[k])return CHIC[k];if(!G
  try{if(big)IR.setSize(256,256);CHIC[k]=snap(GLC[c.m].scene.clone(true))}catch(e){}if(big)IR.setSize(96,96);return CHIC[k]||null}
 function chK(){if(!G.chK||typeof G.chK!=='object')G.chK={t:0,z:0,k:0,p:0};if(G.chK.p==null)G.chK.p=0;return G.chK}
 /* sipariş teslim edildikçe anahtar */
-function chDeliv(){const n=G.st&&G.st.deliv||0;if(!n)return;const K2=chK();if(n%15===0){K2.z++;setTimeout(()=>toast('🗝️ Zümrüt sandık anahtarı kazandın!<br>Pazar › Sandıklar',2200),1800)}else if(n%4===0){K2.t++;setTimeout(()=>toast('🗝️ Tahta sandık anahtarı kazandın!<br>Pazar › Sandıklar',2000),1800)}}
+function chDeliv(){if(TEMEL)return;const n=G.st&&G.st.deliv||0;if(!n)return;const K2=chK();if(n%15===0){K2.z++;setTimeout(()=>toast('🗝️ Zümrüt sandık anahtarı kazandın!<br>Pazar › Sandıklar',2200),1800)}else if(n%4===0){K2.t++;setTimeout(()=>toast('🗝️ Tahta sandık anahtarı kazandın!<br>Pazar › Sandıklar',2000),1800)}}
 const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 function chRoll(c){const got={},add=(k,n)=>{if(!MATS[k])return;got[k]=(got[k]||0)+n};const com=CH_COM.filter(k=>MATS[k]),rare=CH_RARE.filter(k=>MATS[k]),use=chUseful();
  for(let i=0;i<c.com[0];i++)add(use.length&&i%2===0?pick(use):pick(com),rnd(c.com[1],c.com[2]));

@@ -25,7 +25,7 @@ function hzPick(){const ins=G.sigorta&&G.sigorta>NOW();if(ins)return null;const 
 function hzStart(k,t,at){G.haz=G.haz||{};G.haz[k]={t,t0:at||NOW()};const T=HZT[t];if(G.started)toast(`⚠️ ${T.ic} ${k[0]==='P'&&k.length<3?'Bostanda bir tarla':k}: ${T.ad.toLowerCase()}!<br><small>Bahçeye git, ${T.fix.toLowerCase()}${T.lim?' · '+fmtT(T.lim)+' içinde':''}</small>`,3400);sfx.bad&&sfx.bad();hzWarn();save()}
 function hzEnd(k,lost){const h=hzOf(k);if(!h)return;delete G.haz[k];if(/^P\d+$/.test(k)){const o=PL[+k.slice(1)];if(o){if(lost){o.seed=null;o.w=false}else if(o.w)o.end+=NOW()-h.t0;plotSync(o)}}
  else if(lost){delete G.gu[k];gSync()}hzWarn();save()}
-function hzTick(){if(!G.started||G.first||(G.st.deliv||0)<5||G.phase==='craft')return;G.haz=G.haz||{};
+function hzTick(){if(TEMEL)return;if(!G.started||G.first||(G.st.deliv||0)<5||G.phase==='craft')return;G.haz=G.haz||{};
  Object.entries(G.haz).forEach(([k,h])=>{const T=HZT[h.t];if(T.lim&&NOW()>h.t0+T.lim){const nm=k[0]==='P'&&k.length<3?'Tarladaki ürün':k;hzEnd(k,true);G.st.hzLost=(G.st.hzLost||0)+1;toast(`${T.ic} ${nm} ${T.kayip}.${k[0]!=='P'?'<br><small>Yeniden açmak için bahçede satın al</small>':''}`,3200);sfx.bad&&sfx.bad()}});
  if(G.hzLast==null)G.hzLast=NOW();let n=Math.min(6,Math.floor((NOW()-G.hzLast)/HZ_ROLL));if(n<=0)return;
  for(let i=0;i<n;i++){const at=G.hzLast+(i+1)*HZ_ROLL;if(Object.keys(G.haz).length>=HZ_MAX||Math.random()>=HZ_P)continue;const p=hzPick();if(p)hzStart(p[0],p[1],at)}G.hzLast+=n*HZ_ROLL}
