@@ -1,7 +1,23 @@
 # Arasta kaynak kodu
 
-Oyun artık tek dosya değil; `build.py` bu klasördeki parçaları birleştirip `game.js`, `index.html` ve `style.css` üretir.
-Üretilen dosyaları elle düzenleme, değişiklik burada yapılır.
+Oyun tek dosya değil; `tools/build.py` bu klasördeki parçaları birleştirip `game.js` ve `style.css` üretir, `index.html` içindeki sürüm etiketini yeniler.
+Üretilen dosyaları (`game.js`, `style.css`, `test/`) elle düzenleme, değişiklik burada yapılır.
+
+## Derleme
+
+Kod `gh-pages` dalındadır; GitHub Pages bu dalı yayınlar (can-art99.github.io/Arasta).
+
+```
+python3 tools/build.py          # ana oyun  -> game.js, style.css, index.html
+python3 tools/build.py test     # temel test sürümü -> test/
+node --check game.js            # sözdizimi kontrolü (test için: test/game.js)
+```
+
+Sadece Python 3 gerekir; Node yalnızca kontrol için. `index.html` kökte şablon olarak durur; sayfa iskeletinde değişiklik gerekiyorsa doğrudan `index.html` düzenlenir (`shell.html` eski tek dosya derlemesinden kalmıştır).
+
+## Temel test sürümü
+
+`test/index.html` `window.ARASTA_TEMEL=true` koyar. `js/00-0temel.js` kapalı özelliklerin listesini (`TOFF`) tutar; bir özelliği geri açmak için adını oradan sil. Diğer kapatmalar kodda `if(TEMEL)` satırlarıyla işaretli. Test sürümü kayıtları `T:` ön ekiyle ana oyundan ayrı tutar, bulut/hesap çağrısı yapmaz.
 
 - `shell.html`: sayfa iskeleti (HUD, butonlar, kütüphane bağlantıları)
 - `style.css`: tüm arayüz stilleri
@@ -28,5 +44,6 @@ Oyun artık tek dosya değil; `build.py` bu klasördeki parçaları birleştirip
 | 17-kraft-adimlar-1 | şerit, örme, çark, karıştırma, dökme vb. |
 | 18a..18d | diğer kraft adımları (çekiç, taç, körük, vida, tasarım...) |
 | 19-dokunma-dongu | dokunma olayları, çizim katmanı, ana döngü |
+| 00-0temel / 19z-temel | temel test sürümü anahtarı ve gizlemeler |
 
 Derleme: `python3 build.py` (her parçayı ayrıca sözdizimi denetiminden geçirir).
