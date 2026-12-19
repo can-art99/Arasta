@@ -13,7 +13,7 @@ const localStorage=TEMEL?(()=>{const L=window.localStorage,P='T:';return{
 if(TEMEL)document.body.classList.add('temel');
 
 /* varlık sürümleri: build.py dosya özetlerini ekler; değişen model/ses önbellekte takılı kalmaz */
-const AV={"models/anvil_wb.glb":"52ac69be","models/axe.glb":"949e1ac0","models/backpack.glb":"65031792","models/barel_p.glb":"4eb68b57","models/barrel.glb":"f38220bc","models/basket.glb":"cd8cc2a0","models/basketball.glb":"88d20ab2","models/bench_wood.glb":"acfd0a69","models/bike.glb":"55c4fd48","models/birch.glb":"0f1d77fc","models/bookcase_open.glb":"50fffd58","models/bookshelf2.glb":"4a679c62","models/bow.glb":"f4dc416b","models/box_a.glb":"8459979a","models/boxing.glb":"76497853","models/briefcase.glb":"e7c50f6f","models/building.glb":"10f45caa","models/bush.glb":"8d0f508a","models/button.glb":"19fa9fcf","models/c_advent.glb":"457fbace","models/c_archer.glb":"a6ede73d","models/c_astro.glb":"978db57e","models/c_beach.glb":"c6650337","models/c_business.glb":"3d4a114e","models/c_farmer.glb":"8d36f534","models/c_hooded.glb":"34f9b231","models/c_punk.glb":"a45e9c38","models/c_soldier.glb":"e11ae489","models/c_witch.glb":"fc545c80","models/campfire.glb":"d74134c5","models/cap.glb":"f8df1474","models/car.glb":"a0bc3330","models/cat.glb":"7d51db40","models/cauldron.glb":"9926e800","models/ch_1.glb":"f4586892","models/ch_2.glb":"cbe6ee6c","models/ch_3.glb":"abd45384","models/chest.glb":"d735ed88","models/cow.glb":"b5f06201","models/cow2.glb":"9c767988","models/deer.glb":"4339e0bf","models/desk.glb":"40eb9751","models/door.glb":"45eb10db","models/dr_front.glb":"20021fdd","models/dr_straight.glb":"69d61d06","models/drafting_table.glb":"08ffa8b6","models/f_Alternative.glb":"397640a2","models/f_Casual.glb":"fe72b707","models/f_Dress.glb":"3705c428","models/f_TankTop.glb":"c22de5ca","models/f_Woman2.glb":"2c505901","models/farm.glb":"a2323351","models/fl_pink.glb":"2664e1e1","models/fl_stone.glb":"c17309a3","models/flower_petal.glb":"68ff7c5b","models/flower_pot2.glb":"528ebc3e","models/flowerpot.glb":"dcec422d","models/flowers.glb":"fac33c42","models/glove.glb":"0c0b2112","models/goat.glb":"e4e36195","models/handsaw.glb":"d3737480","models/hedge.glb":"1988a810","models/hen.glb":"f5157499","models/horse.glb":"7a286e34","models/husky.glb":"a38f8e64","models/hut.glb":"8688e18d","models/km_books.glb":"be40901b","models/km_cabin.glb":"f4bd69b1","models/km_chair.glb":"785d1677","models/km_couch.glb":"518e9854","models/km_vshelf.glb":"c4f19b33","models/knife.glb":"7099893f","models/lamp_ceil.glb":"6c29c425","models/lamp_desk2.glb":"e11ebca7","models/lamp_lantern.glb":"f145eb70","models/lamp_round.glb":"fec5d921","models/light_desk.glb":"26ac0b48","models/logs.glb":"9bec62d3","models/lounge_chair.glb":"3a002aed","models/m_Casual.glb":"8f572478","models/m_King.glb":"d77adee0","models/m_Knight.glb":"3ab51d63","models/m_LongSleeve.glb":"d859d982","models/m_Shirt.glb":"07920b4e","models/m_Suit.glb":"ee22e4b3","models/m_Worker.glb":"b7b23dba","models/m_anvil.glb":"84046796","models/m_avize.glb":"fdc0fa0d","models/m_axeq.glb":"2e7ba0e5","models/m_baglama.glb":"61e5d5c7","models/m_barrel.glb":"e10cde9f","models/m_bellow.glb":"00068303","models/m_bottle.glb":"ba6f8441","models/m_branch.glb":"a4f3fd69","models/m_brushL.glb":"043fff8a","models/m_brushP.glb":"15751b1f","models/m_bucket.glb":"3b7c5549","models/m_candle.glb":"77859e98","models/m_cboard.glb":"f68c7af6","models/m_cezve.glb":"f82dd4fc","models/m_chest2.glb":"d735ed88","models/m_chest_t.glb":"da17bd3f","models/m_coal.glb":"2b3a541b","models/m_coco.glb":"f3e3c3dd","models/m_cone.glb":"c9427598","models/m_crown.glb":"1e064644","models/m_dagger.glb":"36e7fe0c","models/m_eskici.glb":"f3f55e98","models/m_fan.glb":"321f8fbb","models/m_fici.glb":"eb1cbb2d","models/m_fish.glb":"10c00b0a","models/m_flw.glb":"883a1dbb","models/m_fsingle.glb":"ac59c4d0","models/m_gcut.glb":"da8872c1","models/m_gen.glb":"c0c69a3d","models/m_glue.glb":"6292392a","models/m_grater.glb":"44354aa8","models/m_hammer.glb":"fb3e13c4","models/m_horseshoe.glb":"5ce20d9c","models/m_jar.glb":"361a16b8","models/m_katana.glb":"09e72cd3","models/m_key.glb":"bd030741","models/m_knife.glb":"658069c6","models/m_mine.glb":"0261130c","models/m_mix.glb":"d12837d0","models/m_mower.glb":"8237df1f","models/m_mugc.glb":"7a73c08f","models/m_mugpen.glb":"0d7019d7","models/m_mugwood.glb":"af9458b5","models/m_mulberry.glb":"d989cc30","models/m_nargile.glb":"eef495ce","models/m_necklace.glb":"fc075291","models/m_orn.glb":"c9c8774d","models/m_palm.glb":"3dfeb059","models/m_pillow.glb":"33131719","models/m_pine2.glb":"fd5f05b9","models/m_pipe.glb":"778de017","models/m_pondJ.glb":"4d4298af","models/m_pondP.glb":"ed6a6a8e","models/m_pot.glb":"f752a2b7","models/m_purp.glb":"ff09c876","models/m_rasp.glb":"352fc173","models/m_rocks.glb":"1bb194f0","models/m_rose.glb":"f3d3a196","models/m_rug2.glb":"4257364b","models/m_saber.glb":"91b6508f","models/m_screw.glb":"5f07c56b","models/m_sedir.glb":"7a9bec3e","models/m_shield.glb":"fac71a33","models/m_sledge.glb":"100aef7e","models/m_slicer.glb":"5e45a993","models/m_slippers.glb":"5b22eb50","models/m_spoon.glb":"93c59150","models/m_tabanca.glb":"cedea31b","models/m_torch.glb":"91c5710f","models/m_tray.glb":"34b404d3","models/m_trowel.glb":"a8b1b98c","models/m_utezg.glb":"5a3d4515","models/m_uwin.glb":"0424b7f8","models/m_vase.glb":"9cf9326a","models/m_vitrin.glb":"2541e726","models/m_walnut.glb":"2e9e835f","models/m_willow.glb":"57591751","models/mt_doorIsa.glb":"9d552351","models/mt_doorPoly.glb":"e252af44","models/mt_mouse.glb":"84585432","models/mz_boom.glb":"88e6aad7","models/mz_gramo.glb":"a7eccb7a","models/mz_radio.glb":"9e3b7309","models/pair_of_shoes.glb":"6065ef97","models/picture_frame.glb":"ebb46a4a","models/pig.glb":"c733d566","models/pine.glb":"5920b5c2","models/plant_white.glb":"2eee0cb6","models/post_lantern.glb":"1ec20501","models/rabbit.glb":"7c25a7ec","models/rg_akim.glb":"ca75ed35","models/rg_jarlan.glb":"b28c085c","models/round_rug.glb":"dca52c0e","models/rug.glb":"31e84ae3","models/saw2.glb":"be6e6896","models/scissors.glb":"d4da35c2","models/scissors2.glb":"0b422884","models/shack.glb":"bc7c87f6","models/sheep.glb":"3b483d1d","models/silo.glb":"96d76bb3","models/sk_ax1.glb":"dd2d1066","models/sk_ax2.glb":"db83f9f7","models/sk_hm1.glb":"cb6ac23c","models/sk_hm2.glb":"36c4adb1","models/sk_kn1.glb":"99fe86e4","models/sk_kn2.glb":"36e7fe0c","models/sk_saw1.glb":"7fb05165","models/sk_sc1.glb":"0b422884","models/sk_sc2.glb":"8559c3a9","models/sneaker.glb":"d6d6f125","models/soap.glb":"dd03d05c","models/solder.glb":"cdeeade9","models/spoon.glb":"6a1c473e","models/stalls.glb":"35fcd77d","models/stand.glb":"1cebc9fe","models/stand2.glb":"eea0faf7","models/stool.glb":"e69e0efc","models/street_light.glb":"39728a0a","models/sunglasses.glb":"90c00c81","models/table.glb":"14bf862d","models/tractor.glb":"a9338250","models/trash_can.glb":"26eb2862","models/twisted.glb":"4fe85c16","models/wagon.glb":"9ad44c56","models/wall_art.glb":"7d44e0f2","models/wall_shelf.glb":"a492eca8","models/wallshelf.glb":"b7b47dfc","models/wb_big.glb":"c60a4dad","models/wb_grind.glb":"7aec67a0","models/wb_kenney.glb":"a1d2b35d","models/woodlog.glb":"ce8dc1bc","models/x_ciftci.glb":"a42d0387","models/x_cirak.glb":"79b6dbe1","models/x_coban.glb":"182b951e","sounds/at.mp3":"9cdbcf5a","sounds/bad.mp3":"d0f820d0","sounds/balta.mp3":"aefe026d","sounds/basari.mp3":"6b021cc3","sounds/bell.mp3":"8fc8dd14","sounds/brush.mp3":"8bd2ff23","sounds/cash.mp3":"38aab1ba","sounds/cekic.mp3":"7ecfc181","sounds/cikrik.mp3":"3c32f37d","sounds/cim.mp3":"2b7912ee","sounds/coin.mp3":"a39a6b15","sounds/cut.mp3":"cd70a443","sounds/dok.mp3":"22084014","sounds/dokuma.mp3":"dd427001","sounds/elmas.mp3":"79b0ac3c","sounds/fici.mp3":"dea49543","sounds/good.mp3":"541ba6d7","sounds/horoz.mp3":"5bb556f0","sounds/inek.mp3":"4bed3050","sounds/kalabalik.mp3":"7c4441ab","sounds/karistir.mp3":"967116a5","sounds/kaynama.mp3":"7fb75a89","sounds/kedi.mp3":"ff22dfde","sounds/kombo.mp3":"70f9a59a","sounds/kopek.mp3":"1aa667c5","sounds/korug.mp3":"02f6788d","sounds/koyun.mp3":"28468e1b","sounds/kus.mp3":"328ff133","sounds/list.json":"ccbadffa","sounds/mala.mp3":"3a05693c","sounds/muzik.mp3":"f5f1452d","sounds/ors_cekic.mp3":"f2f1e8bb","sounds/purmuz.mp3":"11d2113a","sounds/reddet.mp3":"3ead3dec","sounds/rende.mp3":"b9c98bfa","sounds/sand.mp3":"3c2e0e8d","sounds/sandik.mp3":"a014e17d","sounds/stitch.mp3":"81a13c10","sounds/sula.mp3":"30c5076b","sounds/tap.mp3":"c4df4408","sounds/tavuk.mp3":"1db76cce","sounds/testere.mp3":"f6a5cf1c","sounds/testere_tezgah.mp3":"cd85d98a","sounds/water.mp3":"ab85393d","sounds/yaprak.mp3":"880ae1c1"};const AU=p=>p+(AV[p]?'?v='+AV[p]:'');
+const AV={"models/anvil_wb.glb":"52ac69be","models/axe.glb":"949e1ac0","models/backpack.glb":"65031792","models/barel_p.glb":"4eb68b57","models/barrel.glb":"f38220bc","models/basket.glb":"cd8cc2a0","models/basketball.glb":"88d20ab2","models/bench_wood.glb":"acfd0a69","models/bike.glb":"55c4fd48","models/birch.glb":"0f1d77fc","models/bookcase_open.glb":"50fffd58","models/bookshelf2.glb":"4a679c62","models/bow.glb":"f4dc416b","models/box_a.glb":"8459979a","models/boxing.glb":"76497853","models/briefcase.glb":"e7c50f6f","models/building.glb":"10f45caa","models/bush.glb":"8d0f508a","models/button.glb":"19fa9fcf","models/c_advent.glb":"457fbace","models/c_archer.glb":"a6ede73d","models/c_astro.glb":"978db57e","models/c_beach.glb":"c6650337","models/c_business.glb":"3d4a114e","models/c_farmer.glb":"8d36f534","models/c_hooded.glb":"34f9b231","models/c_punk.glb":"a45e9c38","models/c_soldier.glb":"e11ae489","models/c_witch.glb":"fc545c80","models/campfire.glb":"d74134c5","models/cap.glb":"f8df1474","models/car.glb":"a0bc3330","models/cat.glb":"7d51db40","models/cauldron.glb":"9926e800","models/ch_1.glb":"f4586892","models/ch_2.glb":"cbe6ee6c","models/ch_3.glb":"abd45384","models/chest.glb":"d735ed88","models/cow.glb":"b5f06201","models/cow2.glb":"9c767988","models/deer.glb":"4339e0bf","models/desk.glb":"40eb9751","models/door.glb":"45eb10db","models/dr_front.glb":"20021fdd","models/dr_straight.glb":"69d61d06","models/drafting_table.glb":"08ffa8b6","models/f_Alternative.glb":"397640a2","models/f_Casual.glb":"fe72b707","models/f_Dress.glb":"3705c428","models/f_TankTop.glb":"c22de5ca","models/f_Woman2.glb":"2c505901","models/farm.glb":"a2323351","models/fl_pink.glb":"2664e1e1","models/fl_stone.glb":"c17309a3","models/flower_petal.glb":"68ff7c5b","models/flower_pot2.glb":"528ebc3e","models/flowerpot.glb":"dcec422d","models/flowers.glb":"fac33c42","models/glove.glb":"0c0b2112","models/goat.glb":"e4e36195","models/handsaw.glb":"d3737480","models/hedge.glb":"1988a810","models/hen.glb":"f5157499","models/horse.glb":"7a286e34","models/husky.glb":"a38f8e64","models/hut.glb":"8688e18d","models/km_books.glb":"be40901b","models/km_cabin.glb":"f4bd69b1","models/km_chair.glb":"785d1677","models/km_couch.glb":"518e9854","models/km_vshelf.glb":"c4f19b33","models/knife.glb":"7099893f","models/lamp_ceil.glb":"6c29c425","models/lamp_desk2.glb":"e11ebca7","models/lamp_lantern.glb":"f145eb70","models/lamp_round.glb":"fec5d921","models/light_desk.glb":"26ac0b48","models/logs.glb":"9bec62d3","models/lounge_chair.glb":"3a002aed","models/m_Casual.glb":"8f572478","models/m_King.glb":"d77adee0","models/m_Knight.glb":"3ab51d63","models/m_LongSleeve.glb":"d859d982","models/m_Shirt.glb":"07920b4e","models/m_Suit.glb":"ee22e4b3","models/m_Worker.glb":"b7b23dba","models/m_anvil.glb":"84046796","models/m_avize.glb":"fdc0fa0d","models/m_axeq.glb":"2e7ba0e5","models/m_baglama.glb":"61e5d5c7","models/m_barrel.glb":"e10cde9f","models/m_bellow.glb":"00068303","models/m_bottle.glb":"ba6f8441","models/m_branch.glb":"a4f3fd69","models/m_brushL.glb":"043fff8a","models/m_brushP.glb":"15751b1f","models/m_bucket.glb":"3b7c5549","models/m_candle.glb":"77859e98","models/m_cboard.glb":"f68c7af6","models/m_cezve.glb":"f82dd4fc","models/m_chest2.glb":"d735ed88","models/m_chest_t.glb":"da17bd3f","models/m_coal.glb":"2b3a541b","models/m_coco.glb":"f3e3c3dd","models/m_cone.glb":"c9427598","models/m_crown.glb":"1e064644","models/m_dagger.glb":"36e7fe0c","models/m_eskici.glb":"f3f55e98","models/m_fan.glb":"321f8fbb","models/m_fici.glb":"eb1cbb2d","models/m_fish.glb":"10c00b0a","models/m_flw.glb":"883a1dbb","models/m_fsingle.glb":"ac59c4d0","models/m_gcut.glb":"da8872c1","models/m_gen.glb":"c0c69a3d","models/m_glue.glb":"6292392a","models/m_grater.glb":"44354aa8","models/m_hammer.glb":"fb3e13c4","models/m_horseshoe.glb":"5ce20d9c","models/m_jar.glb":"361a16b8","models/m_katana.glb":"09e72cd3","models/m_key.glb":"bd030741","models/m_knife.glb":"658069c6","models/m_mine.glb":"0261130c","models/m_mix.glb":"d12837d0","models/m_mower.glb":"8237df1f","models/m_mugc.glb":"7a73c08f","models/m_mugpen.glb":"0d7019d7","models/m_mugwood.glb":"af9458b5","models/m_mulberry.glb":"d989cc30","models/m_nargile.glb":"eef495ce","models/m_necklace.glb":"fc075291","models/m_orn.glb":"c9c8774d","models/m_palm.glb":"3dfeb059","models/m_pillow.glb":"33131719","models/m_pine2.glb":"fd5f05b9","models/m_pipe.glb":"778de017","models/m_pondJ.glb":"4d4298af","models/m_pondP.glb":"ed6a6a8e","models/m_pot.glb":"f752a2b7","models/m_purp.glb":"ff09c876","models/m_rasp.glb":"352fc173","models/m_rocks.glb":"1bb194f0","models/m_rose.glb":"f3d3a196","models/m_rug2.glb":"4257364b","models/m_saber.glb":"91b6508f","models/m_screw.glb":"5f07c56b","models/m_sedir.glb":"7a9bec3e","models/m_shield.glb":"fac71a33","models/m_sledge.glb":"100aef7e","models/m_slicer.glb":"5e45a993","models/m_slippers.glb":"5b22eb50","models/m_spoon.glb":"93c59150","models/m_tabanca.glb":"cedea31b","models/m_torch.glb":"91c5710f","models/m_tray.glb":"34b404d3","models/m_trowel.glb":"a8b1b98c","models/m_utezg.glb":"5a3d4515","models/m_uwin.glb":"0424b7f8","models/m_vase.glb":"9cf9326a","models/m_vitrin.glb":"2541e726","models/m_walnut.glb":"2e9e835f","models/m_willow.glb":"57591751","models/mt_doorIsa.glb":"9d552351","models/mt_doorPoly.glb":"e252af44","models/mt_mouse.glb":"84585432","models/mz_boom.glb":"88e6aad7","models/mz_gramo.glb":"a7eccb7a","models/mz_radio.glb":"9e3b7309","models/pair_of_shoes.glb":"6065ef97","models/picture_frame.glb":"ebb46a4a","models/pig.glb":"c733d566","models/pine.glb":"5920b5c2","models/plant_white.glb":"2eee0cb6","models/post_lantern.glb":"1ec20501","models/rabbit.glb":"7c25a7ec","models/rg_akim.glb":"ca75ed35","models/rg_jarlan.glb":"b28c085c","models/round_rug.glb":"dca52c0e","models/rug.glb":"31e84ae3","models/saw2.glb":"be6e6896","models/scissors.glb":"d4da35c2","models/scissors2.glb":"0b422884","models/shack.glb":"bc7c87f6","models/sheep.glb":"3b483d1d","models/silo.glb":"96d76bb3","models/sk_ax1.glb":"dd2d1066","models/sk_ax2.glb":"db83f9f7","models/sk_hm1.glb":"cb6ac23c","models/sk_hm2.glb":"36c4adb1","models/sk_kn1.glb":"99fe86e4","models/sk_kn2.glb":"36e7fe0c","models/sk_saw1.glb":"7fb05165","models/sk_sc1.glb":"0b422884","models/sk_sc2.glb":"8559c3a9","models/sneaker.glb":"d6d6f125","models/soap.glb":"dd03d05c","models/solder.glb":"cdeeade9","models/spoon.glb":"6a1c473e","models/stalls.glb":"35fcd77d","models/stand.glb":"1cebc9fe","models/stand2.glb":"eea0faf7","models/stool.glb":"e69e0efc","models/street_light.glb":"39728a0a","models/sunglasses.glb":"90c00c81","models/table.glb":"14bf862d","models/test_dograma.glb":"1b630692","models/test_flower_pot2.glb":"2d83ffb4","models/test_light_desk.glb":"d6204f9e","models/test_m_hammer.glb":"e1ea0e6c","models/test_plant_white.glb":"c8746389","models/test_raf.glb":"c1730f40","models/test_round_rug.glb":"e2c30859","models/test_sarkit.glb":"59da3cd2","models/test_scissors2.glb":"a8e66f09","models/test_wall_art.glb":"9ba32a13","models/tractor.glb":"a9338250","models/trash_can.glb":"26eb2862","models/twisted.glb":"4fe85c16","models/wagon.glb":"9ad44c56","models/wall_art.glb":"7d44e0f2","models/wall_shelf.glb":"a492eca8","models/wallshelf.glb":"b7b47dfc","models/wb_big.glb":"c60a4dad","models/wb_grind.glb":"7aec67a0","models/wb_kenney.glb":"a1d2b35d","models/woodlog.glb":"ce8dc1bc","models/x_ciftci.glb":"a42d0387","models/x_cirak.glb":"79b6dbe1","models/x_coban.glb":"182b951e","sounds/at.mp3":"9cdbcf5a","sounds/bad.mp3":"d0f820d0","sounds/balta.mp3":"aefe026d","sounds/basari.mp3":"6b021cc3","sounds/bell.mp3":"8fc8dd14","sounds/brush.mp3":"8bd2ff23","sounds/cash.mp3":"38aab1ba","sounds/cekic.mp3":"7ecfc181","sounds/cikrik.mp3":"3c32f37d","sounds/cim.mp3":"2b7912ee","sounds/coin.mp3":"a39a6b15","sounds/cut.mp3":"cd70a443","sounds/dok.mp3":"22084014","sounds/dokuma.mp3":"dd427001","sounds/elmas.mp3":"79b0ac3c","sounds/fici.mp3":"dea49543","sounds/good.mp3":"541ba6d7","sounds/horoz.mp3":"5bb556f0","sounds/inek.mp3":"4bed3050","sounds/kalabalik.mp3":"7c4441ab","sounds/karistir.mp3":"967116a5","sounds/kaynama.mp3":"7fb75a89","sounds/kedi.mp3":"ff22dfde","sounds/kombo.mp3":"70f9a59a","sounds/kopek.mp3":"1aa667c5","sounds/korug.mp3":"02f6788d","sounds/koyun.mp3":"28468e1b","sounds/kus.mp3":"328ff133","sounds/list.json":"ccbadffa","sounds/mala.mp3":"3a05693c","sounds/muzik.mp3":"f5f1452d","sounds/ors_cekic.mp3":"f2f1e8bb","sounds/purmuz.mp3":"11d2113a","sounds/reddet.mp3":"3ead3dec","sounds/rende.mp3":"b9c98bfa","sounds/sand.mp3":"3c2e0e8d","sounds/sandik.mp3":"a014e17d","sounds/stitch.mp3":"81a13c10","sounds/sula.mp3":"30c5076b","sounds/tap.mp3":"c4df4408","sounds/tavuk.mp3":"1db76cce","sounds/testere.mp3":"f6a5cf1c","sounds/testere_tezgah.mp3":"cd85d98a","sounds/water.mp3":"ab85393d","sounds/yaprak.mp3":"880ae1c1"};const AU=p=>p+(AV[p]?'?v='+AV[p]:'');
 const LD={n:0,t:0};
 /* ses dosyalarını açılışta indir (AudioContext olmadan da), sonradan çöz */
 const SBRAW={};let SBLIST=null;
@@ -21,7 +21,7 @@ try{LD.t++;fetch(AU('sounds/list.json')).then(r=>r.ok?r.json():[]).then(l=>{SBLI
 const HAD_SAVE=(()=>{try{return Object.keys(localStorage).some(k=>/^kraft-save/.test(k))}catch(e){return false}})();
 
 /* ---------- hata takibi: oyunda çıkan hataları sunucuya bildirir (oyuncuya görünmez) ---------- */
-const VER='261219.2042T';const ERRQ=[],ERRS=new Set();let ERRN=0,ERRT=0;
+const VER='261219.2111T';const ERRQ=[],ERRS=new Set();let ERRN=0,ERRT=0;
 function errHash(s){let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36)}
 function errCtx(){const c={v:VER,ua:navigator.userAgent.slice(0,140),w:innerWidth+'x'+innerHeight};try{c.view=view;c.phase=G.phase;c.gold=G.gold;c.tier=G.tier;c.day=G.day;c.rep=G.rep}catch(e){}try{if(K&&K.p){c.pid=K.p.id;c.si=K.si;c.step=K.st&&(K.st.ad||K.st.t)}}catch(e){}try{c.trail=ERRTRAIL.slice(-12)}catch(e){}return c}
 const ERRTRAIL=[];function crumb(s){ERRTRAIL.push(Math.round(performance.now()/1000)+'s '+s);if(ERRTRAIL.length>20)ERRTRAIL.shift()}
@@ -730,8 +730,10 @@ const Y=1.085,BC=V(0,Y,1.66);
 const CTB=M('#8a5530'),CTT=M('#a8693a');add(B(4.2,1.0,1.3),CTB,0,0.5,1.7);add(B(4.4,0.08,1.42),CTT,0,1.04,1.7);
 for(let i=0;i<3;i++)add(B(4.2,0.04,0.02),beam,0,0.25+i*0.28,2.36);
 const MATB=M('#3d5a3a'),MATL=M('#577a52'),MATG=new THREE.Group();S.add(MATG);MATG.add(add(B(1.36,0.006,1.0),MATB,0,Y-0.002,1.66));
+if(!TEMEL){
 for(let i=0;i<7;i++)MATG.add(add(B(0.004,0.008,1.0),MATL,-0.6+i*0.2,Y-0.001,1.66));
 for(let i=0;i<5;i++)MATG.add(add(B(1.36,0.008,0.004),MATL,0,Y-0.001,1.26+i*0.2));
+}
 
 add(B(0.05,0.02,0.32),M('#c0c4c8'),0.9,Y+0.01,1.25).rotation.y=0.5;
 {const bz=1.08;[['#a3302a',-0.6],['#2c3e6b',-0.47],['#c9982a',-0.34]].forEach(([h,x])=>{const o=pot(h);o.scale.setScalar(0.75);o.position.set(x,Y,bz);S.add(o)});
@@ -749,6 +751,107 @@ const DN=80,pg=new THREE.BufferGeometry(),pp=new Float32Array(DN*3);
 for(let i=0;i<DN;i++){pp[i*3]=-1+Math.random()*3;pp[i*3+1]=0.4+Math.random()*2.6;pp[i*3+2]=-3.5+Math.random()*3.5}
 pg.setAttribute('position',new THREE.BufferAttribute(pp,3));
 S.add(new THREE.Points(pg,new THREE.PointsMaterial({color:'#ffe3a0',size:0.025,transparent:true,opacity:0.8,blending:THREE.AdditiveBlending,depthWrite:false})));
+
+/* Temel sürümün dükkânı. Doğrama ve konsollar sahne ölçülerinde,
+   sarkıt mevcut ampulün çevresinde. Etkileşim grupları korunur. */
+if(TEMEL){
+ glb('test_dograma',g=>S.add(g.scene.clone()));
+ glb('test_raf',g=>{
+  for(const side of [-1,1]){
+   const rack=g.scene.clone();
+   rack.scale.x=side;
+   SHO0.add(rack);
+  }
+  S.add(SHO0);
+ });
+ glb('test_sarkit',g=>{
+  const shade=g.scene.clone();
+  shade.position.set(0,2.385,0.6);
+  CL0.add(shade);
+  CL0.remove(shadeL);
+ });
+
+ // Ceviz tahtaların damarları her açılışta aynı kalsın.
+ CTT.map=canTex(1024,512,(c,w,h)=>{
+  let seed=73;
+  const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+  for(let j=0;j<4;j++){
+   const top=j*h/4;
+   c.save();
+   c.beginPath();c.rect(0,top,w,h/4);c.clip();
+   c.fillStyle=['#d5b693','#ecd6b2','#e1c5a1','#ceae8e'][j];
+   c.fillRect(0,top,w,h/4);
+   const knot=[290,753,335,690][j];
+   for(let i=0;i<66;i++){
+    const x=rand()*w*1.6-w*.6,y=top+rand()*128,span=45+rand()*580;
+    const bend=rand()*10-5;
+    c.beginPath();
+    for(let k=0;k<=40;k++){
+     const u=x+span*k/40,dy=y-top-64;
+     const ripple=dy*1.4*Math.exp(-(((u-knot)/74)**2+(dy/27)**2));
+     c.lineTo(u,y+ripple+bend*Math.sin(u/86)+Math.sin(u/32+j));
+    }
+    c.lineWidth=.6+rand()*2.1;
+    c.strokeStyle=i%3?'rgba(88,32,10,.18)':'rgba(255,235,174,.42)';
+    c.stroke();
+   }
+   c.fillStyle='#946441';c.fillRect(0,top,w,1.6);
+   c.fillStyle='#ffdfa8';c.fillRect(0,top+2,w,1);
+   c.restore();
+  }
+ });
+
+ // Izgara aynı 0,2 birimlik aralığı kullanır. Tek doku, kesim düzlemini boş bırakır.
+ MATB.map=canTex(816,600,(c,w,h)=>{
+  c.fillStyle='#9cbdc1';c.fillRect(0,0,w,h);
+  c.fillStyle='#e1efdf';
+  for(let x=48;x<w;x+=120)c.fillRect(x-1,14,2,h-28);
+  for(let y=60;y<h;y+=120)c.fillRect(14,y-1,w-28,2);
+  c.strokeStyle='#ffedbe';c.lineWidth=3;c.strokeRect(12,12,w-24,h-24);
+  c.setLineDash([7,5]);c.lineWidth=2;c.strokeRect(5,5,w-10,h-10);
+  c.fillStyle='#fff4cc';
+  for(let x=48;x<w;x+=12){
+   const len=(x-48)%60?5:12;
+   c.fillRect(x-1,14,2,len);c.fillRect(x-1,h-14-len,2,len);
+  }
+  for(const x of [30,w-30])for(const y of [30,h-30]){
+   c.save();c.translate(x,y);c.rotate(Math.PI/4);
+   c.fillRect(-9,-9,18,18);c.fillStyle='#365348';c.fillRect(-4,-4,8,8);
+   c.restore();
+  }
+ });
+
+ // Pencerenin gün saati ve hava durumuna göre değişen rengi dokuyu da boyar.
+ winM.map=canTex(512,384,(c,w,h)=>{
+  const sky=c.createLinearGradient(0,0,0,295);
+  sky.addColorStop(0,'#549bcb');sky.addColorStop(1,'#ffeec6');
+  c.fillStyle=sky;c.fillRect(0,0,w,h);
+  function oval(x,y,a,b,color){
+   c.fillStyle=color;c.beginPath();c.ellipse(x,y,a,b,0,0,Math.PI*2);c.fill();
+  }
+  function shape(color,...pts){
+   c.fillStyle=color;c.beginPath();
+   for(const [x,y] of pts)c.lineTo(x,y);
+   c.closePath();c.fill();
+  }
+  for(const [x,y] of [[72,99],[197,66],[410,127]]){
+   oval(x,y,63,8,'#f8efda');oval(x-12,y-8,25,12,'#f8efda');
+  }
+  shape('#90b5bd',[0,206],[76,140],[168,224],[301,141],[375,193],[468,155],[512,180],[512,h],[0,h]);
+  shape('#669196',[0,163],[100,240],[162,207],[303,262],[416,193],[512,251],[512,h],[0,h]);
+  for(const [x,y] of [[2,244],[235,278],[370,241],[458,291],[130,314]]){
+   c.fillStyle='#eec18a';c.fillRect(x,y,117,140);
+   c.fillStyle='#ad6241';c.fillRect(x+18,y-36,13,36);
+   shape('#b65737',[x-9,y+4],[x+21,y-27],[x+94,y-27],[x+125,y+4]);
+   for(let i=0;i<3;i++){
+    c.fillStyle='#475866';c.fillRect(x+14+i*34,y+17,14,25);
+   }
+  }
+  for(const [x,y] of [[20,230],[133,190],[158,229],[275,245],[470,192],[498,241]]){
+   oval(x,y+103,17,103,'#2a5756');oval(x-5,y+86,10,77,'#477564');
+  }
+ });
+}
 
 /* ---------- işlik ---------- */
 const LBL=[];
@@ -1617,8 +1720,15 @@ function mergeStatic(g){if(g.animations&&g.animations.length)return;const sc=g.s
   const m2=new THREE.Mesh(G2,mat);m2.castShadow=true;m2.receiveShadow=true;m2.name='birlesik';out.push(m2)}
  if(sc.children.some(c=>c.isBufferGeometry))return;while(sc.children.length)sc.remove(sc.children[0]);out.forEach(m=>sc.add(m))}
 function glb(n,cb){if(GLC[n]){cb(GLC[n]);return}if(!THREE.GLTFLoader)return;if(GLW[n]){GLW[n].push(cb);return}GLW[n]=[cb];
- new THREE.GLTFLoader().load(AU('models/'+n+'.glb'),g=>{prepModel(g.scene,NOCONV.has(n));let fi=0;g.scene.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{const ov=OVR[n];if(ov&&ov[m.name])m.color.set(ov[m.name]);if(n==='scissors2'&&/Steel/.test(m.name))m.roughness=0.3;if(n==='pine'){const ps=o.geometry.attributes.position;o.geometry.computeBoundingBox();const bb=o.geometry.boundingBox,H=bb.max.y-bb.min.y,R=Math.max(bb.max.x-bb.min.x,bb.max.z-bb.min.z)/2,cx=(bb.max.x+bb.min.x)/2,cz=(bb.max.z+bb.min.z)/2,col=new Float32Array(ps.count*3),bk=new THREE.Color('#6b4a2b'),lf=new THREE.Color('#3f6a34'),lt=new THREE.Color('#5f8a44'),t=new THREE.Color();for(let i=0;i<ps.count;i++){const h=(ps.getY(i)-bb.min.y)/H,r=Math.hypot(ps.getX(i)-cx,ps.getZ(i)-cz)/R;if(h<0.3&&r<0.16)t.copy(bk);else t.copy(lf).lerp(lt,Math.min(1,h*0.9+r*0.3));col[i*3]=t.r;col[i*3+1]=t.g;col[i*3+2]=t.b}o.geometry.setAttribute('color',new THREE.BufferAttribute(col,3));m.vertexColors=true;m.color.set('#ffffff');m.needsUpdate=true}if(n==='flowers')m.color.set(FLP[fi++%FLP.length])})});
- g.scene.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.map&&m.transparent){m.transparent=false;m.alphaTest=0.5;m.depthWrite=true;m.side=THREE.DoubleSide}})});if(n!=='birch')try{mergeStatic(g)}catch(e){}GLC[n]=g;GLW[n].forEach(f=>f(g));GLW[n]=null},undefined,()=>{})}
+ // Mantıksal ad aynı kalır. Alet görünümleri ve önbellek bu adı kullanıyor.
+ const original='models/'+n+'.glb',variant='models/test_'+n+'.glb';
+ const load=path=>new THREE.GLTFLoader().load(AU(path),g=>{prepModel(g.scene,NOCONV.has(n));let fi=0;g.scene.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{const ov=OVR[n];if(ov&&ov[m.name])m.color.set(ov[m.name]);if(n==='scissors2'&&/Steel/.test(m.name))m.roughness=0.3;if(n==='pine'){const ps=o.geometry.attributes.position;o.geometry.computeBoundingBox();const bb=o.geometry.boundingBox,H=bb.max.y-bb.min.y,R=Math.max(bb.max.x-bb.min.x,bb.max.z-bb.min.z)/2,cx=(bb.max.x+bb.min.x)/2,cz=(bb.max.z+bb.min.z)/2,col=new Float32Array(ps.count*3),bk=new THREE.Color('#6b4a2b'),lf=new THREE.Color('#3f6a34'),lt=new THREE.Color('#5f8a44'),t=new THREE.Color();for(let i=0;i<ps.count;i++){const h=(ps.getY(i)-bb.min.y)/H,r=Math.hypot(ps.getX(i)-cx,ps.getZ(i)-cz)/R;if(h<0.3&&r<0.16)t.copy(bk);else t.copy(lf).lerp(lt,Math.min(1,h*0.9+r*0.3));col[i*3]=t.r;col[i*3+1]=t.g;col[i*3+2]=t.b}o.geometry.setAttribute('color',new THREE.BufferAttribute(col,3));m.vertexColors=true;m.color.set('#ffffff');m.needsUpdate=true}if(n==='flowers')m.color.set(FLP[fi++%FLP.length])})});
+ g.scene.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{if(m.map&&m.transparent){m.transparent=false;m.alphaTest=0.5;m.depthWrite=true;m.side=THREE.DoubleSide}})});if(n!=='birch')try{mergeStatic(g)}catch(e){}GLC[n]=g;GLW[n].forEach(f=>f(g));GLW[n]=null},undefined,()=>{
+  if(path!==original)load(original);
+  else delete GLW[n];
+ });
+ load(TEMEL&&AV[variant]?variant:original);
+}
 function skin(o,n,opt){place(n,Object.assign({par:o,swap:1},opt,{cb:w=>{if(o.isMesh)o.material=HID}}))}
 function fitM(n,o){const g=GLC[n];if(!g)return null;const m=g.scene.clone(),w=new THREE.Group();m.rotation.set(o.rx||0,0,o.rz||0);w.add(m);m.updateMatrixWorld(true);let bb=new THREE.Box3().setFromObject(m),sz=bb.getSize(V(0,0,0));m.scale.multiplyScalar(o.h?o.h/sz.y:o.w/Math.max(sz.x,sz.z));m.updateMatrixWorld(true);bb=new THREE.Box3().setFromObject(m);m.position.set(-(bb.min.x+bb.max.x)/2,-bb.min.y,-(bb.min.z+bb.max.z)/2);return w}
 function place(n,o){glb(n,g=>{const sk=g.animations.length&&THREE.SkeletonUtils,m=sk?THREE.SkeletonUtils.clone(g.scene):g.scene.clone(),w=new THREE.Group();m.rotation.set(o.rx||0,0,o.rz||0);w.add(m);m.updateMatrixWorld(true);
