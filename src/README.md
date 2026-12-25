@@ -15,6 +15,14 @@ node --check game.js            # sözdizimi kontrolü (test için: test/game.js
 
 Sadece Python 3 gerekir; Node yalnızca kontrol için. `index.html` kökte şablon olarak durur; sayfa iskeletinde değişiklik gerekiyorsa doğrudan `index.html` düzenlenir (`shell.html` eski tek dosya derlemesinden kalmıştır).
 
+## iPhone uygulaması
+
+`ios/` temel sürümü uygulamanın içine koyan ince bir kabuktur. `python3 tools/build.py ios` oyunu, modelleri, sesleri, three.js'i (`vendor/`) ve yazı tiplerini (`font/`) `ios/web/` içine toplar; bu klasör repoya girmez. Proje `cd ios && xcodegen generate` ile oluşur.
+
+- Uygulama `window.ARASTA_IOS=true` ile açılır; kodda `NATIVE` denir. Çevrimdışıdır: sunucu, hesap ve bildirim düğmeleri gizlidir, hiçbir yere veri göndermez. Bu değişirse `gizlilik.html` ve `openPrivacy()` de değişmeli.
+- `.github/workflows/ios.yml` her değişiklikte derler ve simülatörde açıp dener. TestFlight'a yüklemez.
+- Yükleme Rushpaca reposundaki **Arasta TestFlight** akışından elle başlar, Apple anahtarları oradadır. Önce `ios/TestFlight-notlar.txt` dosyasına o sürümün yeniliklerini yaz.
+
 ## Temel test sürümü
 
 `test/index.html` `window.ARASTA_TEMEL=true` koyar. `js/00-0temel.js` kapalı özelliklerin listesini (`TOFF`) tutar; bir özelliği geri açmak için adını oradan sil. Diğer kapatmalar kodda `if(TEMEL)` satırlarıyla işaretli. Test sürümü kayıtları `T:` ön ekiyle ana oyundan ayrı tutar, bulut/hesap çağrısı yapmaz.

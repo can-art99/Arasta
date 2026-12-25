@@ -1,0 +1,12 @@
+Arasta'nın ilk test sürümü
+Zanaat çarşısında kendi dükkânını işlet: siparişi al, ürünü tezgâhta kendi elinle yap, sat.
+• Bu sürümde temel oyun var: dükkân, pazar, bahçe, atölye ve depo.
+• Diğer bölümler sonraki sürümlerde parça parça açılacak.
+• Oyun internetsiz çalışır. İlerlemen bu telefonda kalır.
+
+Lütfen dene
+• İlk siparişi al, tezgâhta bitir ve teslim et. Takıldığın ya da anlamadığın bir adım oldu mu?
+• Kesme, dikme ve çekiçleme parmağa rahat mı?
+• Oyun akıcı mı? Telefon ısınıyor mu?
+• Uygulamayı kapatıp açınca dükkânın kaldığı yerden devam ediyor mu? Ses geri geliyor mu?
+Bir sorun görürsen ekran görüntüsü al, paylaş menüsünden TestFlight'a gönder.
