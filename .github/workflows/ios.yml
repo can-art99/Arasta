@@ -14,7 +14,8 @@ env:
   BUNDLE_ID: com.canart99.arasta
 jobs:
   derle:
-    runs-on: macos-15
+    # Arm Mac sırası sık doluyor ve iş 15 dakikada düşüyor; Intel sırası daha boş
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
